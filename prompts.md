@@ -8,4 +8,5 @@ Here you might find some prompts or repos with prompt ideas for the customisatio
 
 ## Gists and other repos
 
+- https://gist.github.com/lordmatt/19ff62693517d248e522337a8bead296
 
