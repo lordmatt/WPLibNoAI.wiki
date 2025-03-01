@@ -3,6 +3,7 @@ Welcome to the WPLibNoAI wiki! Here you will find lots of ideas for [[texts]] an
 * [[more text ideas|texts]]
 * [[more prompts ideas|prompts]]
 * [[How to customise your plugin]]
+* [[FAQ]]
 
 ## What is libnoai for?
 
