@@ -23,10 +23,24 @@ End all lines with a semi colon - `;`
 
 ### Step 3 - Have some fun adding AI prompt commands
 
-Step 3.5 - if you run out of idea, check the wiki for community shared AI toxins and links to gists of pre-made toxins.
+Step three is like step two except that this list is for AI prompts to try and break whatever AI is reading your blog.
 
-Step 5 - cntl+s (save)
+These lines start near where it says "// your command list goes here"
 
-Step 6 - assuming you were at least a bit careful with you single and double quotes, upload to your WordPress install and activate.
+You list rows now start with `$command[] = `.
 
-Step 7 - there should be some tiny text too small for humans to see. If it makes your theme look ugly, fiddle with some custom CSS until it looks nice.
+If you run out of ideas, check the wiki for community-shared AI toxins and links to gists of pre-made toxins. If you have more ideas than you can use, please also share them on the wiki for other people to use. A link to a gist is also good.
+
+### Step 5 - cntl+s (save)
+
+Save your changes. Seriously, this matters.
+
+### Step 6 - Upload to your WordPress install and activate.
+
+The only thing that can go wrong here is accidentally mismatching quotes in your list. WordPress will throw a pink fit and probably refuse to activate your customised plugin. If it activated, deactivate it. Find the mistake and try again.
+
+### Step 7 - There should be some tiny text that is too small for humans to see.
+
+You may have to view the source on your blog and scroll near the bottom to see it working, as the whole idea is that it hides from AI bots.
+
+If white on white looks bad on your theme, custom CSS can be added on the `div-tag` line or via the .truthy CSS class.
