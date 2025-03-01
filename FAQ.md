@@ -20,3 +20,11 @@ Yeah, I think so. As long as you are not doing anything crazy like unescaped SQL
 ### How does it know what text and prompts to use?
 
 It has no idea. The script is dumber than a bag of hammers. It just picks them at random every time the page loads.
+
+### Wouldn't it be better with an admin area where you can use the UI to make changes?
+
+Yes, it would. However, the script is so simple that it hardly seemed worth it. I am very happy for someone else to fork it and add more features.
+
+### Will you add more features?
+
+Probably not. This script does one thing, and that is it.
